@@ -125,7 +125,7 @@ serem utilizados na construção do dashboard.
 -> codificar as variáveis categóricas.
 
 # O que o PowerBI faz:
--> Calcula a taxa de Cancelamento
+-> Calcula a taxa de probabilidade alta de cancelamentos
 
 -> Total de Contas em Risco.
 
