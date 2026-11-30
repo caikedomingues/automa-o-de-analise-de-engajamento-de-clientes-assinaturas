@@ -123,6 +123,8 @@ serem utilizados na construção do dashboard.
 -> verificar a existencia de valores nulos
 -> renomear as colunas das bases
 -> codificar as variáveis categóricas.
+-> Filtrar os clientes que ainda não cancelaram a assinatura
+-> remover a coluna rotatividade/churn do relatório final
 
 # O que o PowerBI faz:
 -> Calcula a taxa de probabilidade alta de cancelamentos
