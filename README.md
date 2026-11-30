@@ -66,6 +66,13 @@ no treino e na predição do modelo.
 
 -> OneHotEncoder: Classe que codifica dados categóricos que não possuem uma ordem lógica.
 
+-> train_test_split: Função que divide os dados entre treino e teste
+
+-> roc_auc_score: Função que utiliza a curva roc para avaliar a eficência do modelo.
+
+-> numpy: Biblioteca utilizada para criar as classificações de acordo com os resultados
+das predições.
+
 -> datetime: Módulo que ira registrar a data e hora em que cada etapa do processo foi executada.
 
 # O que o Python faz:
@@ -83,6 +90,9 @@ no modelo de predição.
 
 -> Ira tratar e preparar os dados que serão usados no treinamento\teste 
 do modelo.
+
+-> Ira verificar se a nomeação original das colunas não segue o padrão definido
+pela documentação
 
 -> Ira acessar a pasta que contém os arquivos que serão utilizados
 no modelo de predição para a geração do relatório.
