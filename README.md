@@ -131,3 +131,5 @@ serem utilizados na construção do dashboard.
 
 -> lista de contas prioritárias para a ação de retenção. 
 
+-> Total de clientes analisados
+
