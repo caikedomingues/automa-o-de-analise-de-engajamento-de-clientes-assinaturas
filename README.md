@@ -129,7 +129,7 @@ serem utilizados na construção do dashboard.
 # O que o PowerBI faz:
 -> Calcula a taxa de probabilidade alta de cancelamentos
 
--> Total de Contas em Risco.
+-> Total de Contas em Risco (contas com probabilidade média e alta de cancelamento).
 
 -> lista de contas prioritárias para a ação de retenção. 
 
