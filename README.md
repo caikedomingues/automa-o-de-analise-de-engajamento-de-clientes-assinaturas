@@ -113,7 +113,7 @@ serem utilizados na construção do dashboard.
 
 -> Médio: Probabilidade entre 0.3 e 0.7 (30% a 70%)
 
--> Alto: obabilidade > 0.7 (Mais de 70% de chance)
+-> Alto: probabilidade > 0.7 (Mais de 70% de chance)
 
 # Etapas de Processamentos dos dados na automação Python
 -> Acesso as pastas de dados
